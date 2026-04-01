@@ -1,0 +1,21 @@
+.container {
+    height: 700%;
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    
+}
+
+.item {
+    width: 70px;
+    padding: 30px;
+    margin: 10px;
+    background-color: lightcoral;
+    text-align: center;
+    font-size: 30px;
+    color: whitesmoke;
+}
